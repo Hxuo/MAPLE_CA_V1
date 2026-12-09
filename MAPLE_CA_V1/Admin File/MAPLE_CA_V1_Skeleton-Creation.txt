@@ -1,0 +1,212 @@
+MAPLE_CA_V1 — PRODUCTION CODE SKELETON CREATION
+===========================================================================
+Windows Command Prompt (CMD) commands | Safe: creates MISSING files only
+
+PURPOSE
+  Recreate the exact production folder structure: 51 individual FMC adapters,
+  7 shared core modules, generated runtime bundles, application files,
+  PDF.js runtime assets, essential build script and FMC manifest, and one README.
+
+IMPORTANT
+  Creates EMPTY FILES ONLY, not a working application. Populate all files
+  with genuine matching contents. Copy actual binary icons and vendor files.
+  Existing files are never overwritten; extra files are not removed.
+  Use a clean workspace and run each step in order. Stop if a command fails.
+
+STEP 1 — Open Command Prompt (CMD) and go to your workspace:
+  cd /d "%USERPROFILE%\Documents"
+
+STEP 2 — Create the MAPLE_CA_V1 root folder:
+  if not exist "MAPLE_CA_V1" mkdir "MAPLE_CA_V1"
+  cd /d "MAPLE_CA_V1"
+
+STEP 3 — Create production and essential build directories:
+  if not exist "Admin File" mkdir "Admin File"
+  if not exist "Admin File\Assets" mkdir "Admin File\Assets"
+  if not exist "Admin File\css" mkdir "Admin File\css"
+  if not exist "Admin File\dev-tools" mkdir "Admin File\dev-tools"
+  if not exist "Admin File\js" mkdir "Admin File\js"
+  if not exist "Admin File\vendor" mkdir "Admin File\vendor"
+  if not exist "Admin File\Assets\Icons" mkdir "Admin File\Assets\Icons"
+  if not exist "Admin File\js\core" mkdir "Admin File\js\core"
+  if not exist "Admin File\js\fmc" mkdir "Admin File\js\fmc"
+  if not exist "Admin File\vendor\pdfjs" mkdir "Admin File\vendor\pdfjs"
+
+STEP 4 — Create every missing production/source/build file (ALL 51 FMCs):
+  if not exist "Admin File\Assets\Icons\LSEG.jpg" type nul > "Admin File\Assets\Icons\LSEG.jpg"
+  if not exist "Admin File\Assets\Icons\sales-report.png" type nul > "Admin File\Assets\Icons\sales-report.png"
+  if not exist "Admin File\README.md" type nul > "Admin File\README.md"
+  if not exist "Admin File\css\style.css" type nul > "Admin File\css\style.css"
+  if not exist "Admin File\dev-tools\build.cjs" type nul > "Admin File\dev-tools\build.cjs"
+  if not exist "Admin File\dev-tools\fmc-manifest.json" type nul > "Admin File\dev-tools\fmc-manifest.json"
+  if not exist "Admin File\js\app.js" type nul > "Admin File\js\app.js"
+  if not exist "Admin File\js\core\evidence-engine.js" type nul > "Admin File\js\core\evidence-engine.js"
+  if not exist "Admin File\js\core\evidence-utils.js" type nul > "Admin File\js\core\evidence-utils.js"
+  if not exist "Admin File\js\core\extraction-engine.js" type nul > "Admin File\js\core\extraction-engine.js"
+  if not exist "Admin File\js\core\fmc-registry.js" type nul > "Admin File\js\core\fmc-registry.js"
+  if not exist "Admin File\js\core\series-designations.js" type nul > "Admin File\js\core\series-designations.js"
+  if not exist "Admin File\js\core\shared-utils.js" type nul > "Admin File\js\core\shared-utils.js"
+  if not exist "Admin File\js\core\total-expense-ratio.js" type nul > "Admin File\js\core\total-expense-ratio.js"
+  if not exist "Admin File\js\engine.js" type nul > "Admin File\js\engine.js"
+  if not exist "Admin File\js\evidence-locator.js" type nul > "Admin File\js\evidence-locator.js"
+  if not exist "Admin File\js\evidence-viewer.js" type nul > "Admin File\js\evidence-viewer.js"
+  if not exist "Admin File\js\excel-export.js" type nul > "Admin File\js\excel-export.js"
+  if not exist "Admin File\js\filter-excel.js" type nul > "Admin File\js\filter-excel.js"
+  if not exist "Admin File\js\fmc\accelerate.js" type nul > "Admin File\js\fmc\accelerate.js"
+  if not exist "Admin File\js\fmc\agf.js" type nul > "Admin File\js\fmc\agf.js"
+  if not exist "Admin File\js\fmc\arrow_capital.js" type nul > "Admin File\js\fmc\arrow_capital.js"
+  if not exist "Admin File\js\fmc\barrantagh.js" type nul > "Admin File\js\fmc\barrantagh.js"
+  if not exist "Admin File\js\fmc\best.js" type nul > "Admin File\js\fmc\best.js"
+  if not exist "Admin File\js\fmc\beutel_goodman.js" type nul > "Admin File\js\fmc\beutel_goodman.js"
+  if not exist "Admin File\js\fmc\blackrock.js" type nul > "Admin File\js\fmc\blackrock.js"
+  if not exist "Admin File\js\fmc\bmg.js" type nul > "Admin File\js\fmc\bmg.js"
+  if not exist "Admin File\js\fmc\bmo.js" type nul > "Admin File\js\fmc\bmo.js"
+  if not exist "Admin File\js\fmc\brandes.js" type nul > "Admin File\js\fmc\brandes.js"
+  if not exist "Admin File\js\fmc\brompton.js" type nul > "Admin File\js\fmc\brompton.js"
+  if not exist "Admin File\js\fmc\canada_life.js" type nul > "Admin File\js\fmc\canada_life.js"
+  if not exist "Admin File\js\fmc\capital_group.js" type nul > "Admin File\js\fmc\capital_group.js"
+  if not exist "Admin File\js\fmc\capstone.js" type nul > "Admin File\js\fmc\capstone.js"
+  if not exist "Admin File\js\fmc\ccl.js" type nul > "Admin File\js\fmc\ccl.js"
+  if not exist "Admin File\js\fmc\ci.js" type nul > "Admin File\js\fmc\ci.js"
+  if not exist "Admin File\js\fmc\cibc.js" type nul > "Admin File\js\fmc\cibc.js"
+  if not exist "Admin File\js\fmc\desjardins.js" type nul > "Admin File\js\fmc\desjardins.js"
+  if not exist "Admin File\js\fmc\dynamic.js" type nul > "Admin File\js\fmc\dynamic.js"
+  if not exist "Admin File\js\fmc\edgepoint.js" type nul > "Admin File\js\fmc\edgepoint.js"
+  if not exist "Admin File\js\fmc\fidelity.js" type nul > "Admin File\js\fmc\fidelity.js"
+  if not exist "Admin File\js\fmc\first_trust.js" type nul > "Admin File\js\fmc\first_trust.js"
+  if not exist "Admin File\js\fmc\franklin.js" type nul > "Admin File\js\fmc\franklin.js"
+  if not exist "Admin File\js\fmc\global_x.js" type nul > "Admin File\js\fmc\global_x.js"
+  if not exist "Admin File\js\fmc\guardian.js" type nul > "Admin File\js\fmc\guardian.js"
+  if not exist "Admin File\js\fmc\hamilton.js" type nul > "Admin File\js\fmc\hamilton.js"
+  if not exist "Admin File\js\fmc\harvest.js" type nul > "Admin File\js\fmc\harvest.js"
+  if not exist "Admin File\js\fmc\ia_clarington.js" type nul > "Admin File\js\fmc\ia_clarington.js"
+  if not exist "Admin File\js\fmc\ig_mackenzie.js" type nul > "Admin File\js\fmc\ig_mackenzie.js"
+  if not exist "Admin File\js\fmc\invesco.js" type nul > "Admin File\js\fmc\invesco.js"
+  if not exist "Admin File\js\fmc\leith_wheeler.js" type nul > "Admin File\js\fmc\leith_wheeler.js"
+  if not exist "Admin File\js\fmc\lysander.js" type nul > "Admin File\js\fmc\lysander.js"
+  if not exist "Admin File\js\fmc\mackenzie.js" type nul > "Admin File\js\fmc\mackenzie.js"
+  if not exist "Admin File\js\fmc\manulife.js" type nul > "Admin File\js\fmc\manulife.js"
+  if not exist "Admin File\js\fmc\mawer.js" type nul > "Admin File\js\fmc\mawer.js"
+  if not exist "Admin File\js\fmc\middlefield.js" type nul > "Admin File\js\fmc\middlefield.js"
+  if not exist "Admin File\js\fmc\nbi.js" type nul > "Admin File\js\fmc\nbi.js"
+  if not exist "Admin File\js\fmc\nei.js" type nul > "Admin File\js\fmc\nei.js"
+  if not exist "Admin File\js\fmc\newgen.js" type nul > "Admin File\js\fmc\newgen.js"
+  if not exist "Admin File\js\fmc\ninepoint.js" type nul > "Admin File\js\fmc\ninepoint.js"
+  if not exist "Admin File\js\fmc\pender.js" type nul > "Admin File\js\fmc\pender.js"
+  if not exist "Admin File\js\fmc\purpose.js" type nul > "Admin File\js\fmc\purpose.js"
+  if not exist "Admin File\js\fmc\rbc.js" type nul > "Admin File\js\fmc\rbc.js"
+  if not exist "Admin File\js\fmc\rgp.js" type nul > "Admin File\js\fmc\rgp.js"
+  if not exist "Admin File\js\fmc\rpia.js" type nul > "Admin File\js\fmc\rpia.js"
+  if not exist "Admin File\js\fmc\scotia.js" type nul > "Admin File\js\fmc\scotia.js"
+  if not exist "Admin File\js\fmc\sei.js" type nul > "Admin File\js\fmc\sei.js"
+  if not exist "Admin File\js\fmc\sun_life.js" type nul > "Admin File\js\fmc\sun_life.js"
+  if not exist "Admin File\js\fmc\td.js" type nul > "Admin File\js\fmc\td.js"
+  if not exist "Admin File\js\fmc\three_iq.js" type nul > "Admin File\js\fmc\three_iq.js"
+  if not exist "Admin File\js\fmc\vanguard.js" type nul > "Admin File\js\fmc\vanguard.js"
+  if not exist "Admin File\js\lcore-export.js" type nul > "Admin File\js\lcore-export.js"
+  if not exist "Admin File\js\pdf-reader.js" type nul > "Admin File\js\pdf-reader.js"
+  if not exist "Admin File\js\storage.js" type nul > "Admin File\js\storage.js"
+  if not exist "Admin File\vendor\pdfjs\pdf.min.js" type nul > "Admin File\vendor\pdfjs\pdf.min.js"
+  if not exist "Admin File\vendor\pdfjs\pdf.worker.min.js" type nul > "Admin File\vendor\pdfjs\pdf.worker.min.js"
+  if not exist "index.html" type nul > "index.html"
+
+STEP 5 — Verify the folder tree (from MAPLE_CA_V1 root):
+  tree /F
+
+EXPECTED ROOT STRUCTURE
+  MAPLE_CA_V1\
+    Admin File\
+      Assets\Icons\
+      css\
+      dev-tools\
+        build.cjs
+        fmc-manifest.json
+      js\
+        core\
+        fmc\
+      vendor\pdfjs\
+      README.md
+    index.html
+
+EXPECTED COUNTS (clean folder)
+  FMC adapter placeholders: 51
+  Shared core module placeholders: 7
+  Essential build placeholders: 2
+  Other application/runtime/documentation placeholders: 16
+  Total unique file placeholders: 76
+  Direct root entries: 2 (Admin File and index.html)
+
+POPULATE / BUILD / DEPLOY
+  1. Copy the genuine adapter and core source files, build.cjs and
+     fmc-manifest.json from the matching production edition.
+  2. Populate all application JavaScript, CSS, README and real vendor/assets.
+     Copy index.html with its Admin File resource paths.
+  3. Copy the matching generated engine.js and evidence-locator.js bundles
+     OR generate them using the included build script after all source
+     files and the manifest have been populated.
+  4. To rebuild after source/manifest changes, run from MAPLE_CA_V1 root:
+       node "Admin File\dev-tools\build.cjs"
+     Requires Node.js, not npm installation. Do not run on empty placeholders.
+     If matching generated bundles were copied, rebuilding is optional.
+  5. Open index.html from the complete project folder. Node.js is not needed
+     for normal browser use. Keep paths and filename casing unchanged.
+  6. Back up existing browser history before moving to a new file location.
+
+ARCHITECTURE NOTE
+  The individual FMC adapters and core modules are the modular source.
+  The build script combines the manifest-registered source modules into
+  engine.js and evidence-locator.js. The browser loads those bundles.
+  Rebuild after source changes; do not edit the generated bundles directly.
+
+Registered FMC adapter names (full production set):
+  Admin File\js\fmc\accelerate.js
+  Admin File\js\fmc\agf.js
+  Admin File\js\fmc\arrow_capital.js
+  Admin File\js\fmc\barrantagh.js
+  Admin File\js\fmc\best.js
+  Admin File\js\fmc\beutel_goodman.js
+  Admin File\js\fmc\blackrock.js
+  Admin File\js\fmc\bmg.js
+  Admin File\js\fmc\bmo.js
+  Admin File\js\fmc\brandes.js
+  Admin File\js\fmc\brompton.js
+  Admin File\js\fmc\canada_life.js
+  Admin File\js\fmc\capital_group.js
+  Admin File\js\fmc\capstone.js
+  Admin File\js\fmc\ccl.js
+  Admin File\js\fmc\ci.js
+  Admin File\js\fmc\cibc.js
+  Admin File\js\fmc\desjardins.js
+  Admin File\js\fmc\dynamic.js
+  Admin File\js\fmc\edgepoint.js
+  Admin File\js\fmc\fidelity.js
+  Admin File\js\fmc\first_trust.js
+  Admin File\js\fmc\franklin.js
+  Admin File\js\fmc\global_x.js
+  Admin File\js\fmc\guardian.js
+  Admin File\js\fmc\hamilton.js
+  Admin File\js\fmc\harvest.js
+  Admin File\js\fmc\ia_clarington.js
+  Admin File\js\fmc\ig_mackenzie.js
+  Admin File\js\fmc\invesco.js
+  Admin File\js\fmc\leith_wheeler.js
+  Admin File\js\fmc\lysander.js
+  Admin File\js\fmc\mackenzie.js
+  Admin File\js\fmc\manulife.js
+  Admin File\js\fmc\mawer.js
+  Admin File\js\fmc\middlefield.js
+  Admin File\js\fmc\nbi.js
+  Admin File\js\fmc\nei.js
+  Admin File\js\fmc\newgen.js
+  Admin File\js\fmc\ninepoint.js
+  Admin File\js\fmc\pender.js
+  Admin File\js\fmc\purpose.js
+  Admin File\js\fmc\rbc.js
+  Admin File\js\fmc\rgp.js
+  Admin File\js\fmc\rpia.js
+  Admin File\js\fmc\scotia.js
+  Admin File\js\fmc\sei.js
+  Admin File\js\fmc\sun_life.js
+  Admin File\js\fmc\td.js
+  Admin File\js\fmc\three_iq.js
+  Admin File\js\fmc\vanguard.js

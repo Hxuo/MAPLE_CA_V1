@@ -210,3 +210,6 @@ Registered FMC adapter names (full production set):
   Admin File\js\fmc\td.js
   Admin File\js\fmc\three_iq.js
   Admin File\js\fmc\vanguard.js
+
+after build and code
+node "Admin File\dev-tools\build.cjs"
